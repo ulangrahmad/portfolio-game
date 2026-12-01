@@ -361,7 +361,7 @@ export default function App() {
                     <div className="space-y-4 text-xl">
                       <div className="pixel-box p-4 border-[var(--color-game-cyan)]">
                         <p className="text-[var(--color-game-yellow)] mb-2">► PLAYER DATA</p>
-                        <StatRow label="CLASS" value="SOC ANALYST / WEB DEV" />
+                        <StatRow label="CLASS" value="SOC ANALYST / QA TESTER" />
                         <StatRow label="LOCATION" value="DEPOK, INDONESIA" />
                         <StatRow label="LEVEL" value="GRADUATE (2023)" />
                         <StatRow label="GUILD" value="GUNADARMA UNIVERSITY" />
